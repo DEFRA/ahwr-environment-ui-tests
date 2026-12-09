@@ -40,10 +40,10 @@
     "@wdio/local-runner": "9.31.7",
     "@wdio/mocha-framework": "9.31.7",
     "@wdio/spec-reporter": "9.31.2",
-    "allure-commandline": "2.43.0",
+    "allure-commandline": "2.46.2",
     "esm-module-alias": "2.2.1",
     "global-agent": "3.0.0",
-    "undici": "8.10.2"
+    "undici": "8.14.0"
   },
   "devDependencies": {
     "eslint": "9.39.5",
